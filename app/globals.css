@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 20% 98%;
+    --surface: 0 0% 100%;
+    --surface-elevated: 0 0% 100%;
+    --foreground: 222 47% 11%;
+    --text-primary: 222 47% 11%;
+    --text-secondary: 215 19% 35%;
+    --text-muted: 215 16% 47%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 175 84% 32%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 25% 95%;
+    --secondary-foreground: 222 47% 11%;
+    --muted: 210 25% 95%;
+    --muted-foreground: 215 16% 47%;
+    --accent: 175 45% 93%;
+    --accent-foreground: 175 84% 24%;
+    --success: 158 75% 34%;
+    --success-foreground: 0 0% 100%;
+    --success-soft: 152 76% 93%;
+    --warning: 38 92% 46%;
+    --warning-foreground: 0 0% 100%;
+    --warning-soft: 45 93% 92%;
+    --danger: 0 72% 51%;
+    --danger-foreground: 0 0% 98%;
+    --danger-soft: 0 86% 94%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 214 24% 89%;
+    --input: 214 24% 89%;
+    --ring: 175 84% 32%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 220 20% 5%;
+    --surface: 220 18% 8%;
+    --surface-elevated: 220 16% 11%;
+    --foreground: 210 20% 96%;
+    --text-primary: 210 20% 96%;
+    --text-secondary: 215 16% 72%;
+    --text-muted: 215 14% 56%;
+    --card: 220 18% 8%;
+    --card-foreground: 210 20% 96%;
+    --popover: 220 18% 9%;
+    --popover-foreground: 210 20% 96%;
+    --primary: 173 80% 38%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 14% 13%;
+    --secondary-foreground: 210 20% 96%;
+    --muted: 220 14% 13%;
+    --muted-foreground: 215 14% 58%;
+    --accent: 175 42% 14%;
+    --accent-foreground: 173 80% 62%;
+    --success: 158 68% 42%;
+    --success-foreground: 0 0% 100%;
+    --success-soft: 158 40% 14%;
+    --warning: 38 92% 52%;
+    --warning-foreground: 220 20% 6%;
+    --warning-soft: 38 45% 15%;
+    --danger: 0 68% 52%;
+    --danger-foreground: 0 0% 98%;
+    --danger-soft: 0 42% 15%;
+    --destructive: 0 63% 45%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 14% 16%;
+    --input: 220 14% 16%;
+    --ring: 173 80% 38%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle tactical grid surface for simulator & NFC hero */
+.bg-nfc-grid {
+  background-image: radial-gradient(hsl(var(--border)) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
